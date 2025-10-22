@@ -1,0 +1,5 @@
+{
+  "name": "MOODNFT",
+  "description": "MOODNFT: An application that generates a unique, NFT-style digital art piece based on your current mood, preferred color palette, and art style using AI.",
+  "requestFramePermissions": []
+}
